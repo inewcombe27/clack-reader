@@ -3,7 +3,7 @@ substitutions:
   name: clack
   friendly_name: Clack
   device_description: "Esphome component for Clack WS1 softener with TOF sensor saltlevel detection"
-  timezone: "Europe/Amsterdam"
+  timezone: "America/New_York"
   # Interval substitutions:
   salt_level_update_interval: 30s
   watermeter_update_interval: 600s # 10 minutes
@@ -60,7 +60,6 @@ wifi:
     ssid: "${name}"
     password: "configesp"
     ap_timeout: 15s
-
 # Enable Over The Air Updates
 ota:
   platform: esphome

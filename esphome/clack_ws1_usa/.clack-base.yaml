@@ -336,7 +336,7 @@ script:
           state: !lambda |-
             char str[32];
             time_t currTime = id(sntp_time).now().timestamp;
-            strftime(str, sizeof(str), "%a %d %b %H:%M", localtime(&currTime));
+            strftime(str, sizeof(str), "%a %b %d %H:%M", localtime(&currTime));
             id(regen_date_last) = str;
             return  { str };
       # Step 1: Backwash
@@ -485,7 +485,7 @@ script:
           state: !lambda |-
             char str[32];
             time_t currTime = id(sntp_time).now().timestamp;
-            strftime(str, sizeof(str), "%a %d %b %H:%M", localtime(&currTime));
+            strftime(str, sizeof(str), "%a %b %d %H:%M", localtime(&currTime));
             id(regen_date_last) = str;
             return  { str };
       # Step 1: Backwash
@@ -688,7 +688,7 @@ script:
           state: !lambda |-
             char str[32];
             time_t currTime = id(sntp_time).now().timestamp;
-            strftime(str, sizeof(str), "%a %d %b %H:%M", localtime(&currTime));
+            strftime(str, sizeof(str), "%a %b %d %H:%M", localtime(&currTime));
             id(regen_date_last) = str;
             return  { str };
       # Step 3: Backwash
@@ -849,7 +849,7 @@ script:
           state: !lambda |-
             char str[32];
             time_t currTime = id(sntp_time).now().timestamp;
-            strftime(str, sizeof(str), "%a %d %b %H:%M", localtime(&currTime));
+            strftime(str, sizeof(str), "%a %b %d %H:%M", localtime(&currTime));
             id(regen_date_last) = str;
             return  { str };
       # Step 3: Backwash
